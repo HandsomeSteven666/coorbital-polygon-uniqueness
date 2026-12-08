@@ -1,0 +1,364 @@
+{
+  "status": "PASS",
+  "satellites": 10,
+  "input_sha256": {
+    "coorbital_round3/numerical/ten_first_axis_repaired_tree.jsonl": "d4969cafcd6f8250aa6567502330d1839ad1e8af7d9addfccdaa737fa080ddf0",
+    "coorbital_round3/numerical/ten_first_axis_cover_certificate.py": "ea04450169efcb4cac81207e94e67adf7ef75795a995701fa1f28a7d9282fa62",
+    "coorbital_round3/numerical/ten_first_axis_certificate_result.json": "c39cddd05c332b0f7d40ffff0b9fff091b92473cd9d001d425de5c4224da6681"
+  },
+  "domain_scale": "3000000000000000000",
+  "minimum_gap_over_pi": "1/15",
+  "maximum_gap_over_pi": "7/5",
+  "largest_gap_index": 4,
+  "orientation_pair": [
+    0,
+    8
+  ],
+  "nodes": 236375,
+  "interior_closed_splits": 118187,
+  "independently_feasible_nodes": 236328,
+  "arity_or_id_errors": 0,
+  "frontier": 0,
+  "feasible_cells_discarded": 0,
+  "tightened_boxes_omitting_feasible_points": 0,
+  "discarded_empty_cells": [
+    {
+      "id": 130076,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000001050,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 145998,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000870,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 145996,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000870,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 150368,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000420,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 150366,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000420,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 150364,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000420,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 150756,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6137499999999999930,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 150852,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6137499999999999950,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 150868,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6137499999999999950,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 150922,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6137499999999999950,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 151006,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6137499999999999950,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 151116,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6137499999999999950,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 151268,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6137499999999999950,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 151426,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6137499999999999950,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 151648,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6137499999999999950,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 200432,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000030,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 203724,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000100,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 217140,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000060,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 217688,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000100,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 217692,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000120,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 218744,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000120,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 219368,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000220,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 220052,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000220,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 220290,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000300,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 220332,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000200,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 220376,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000200,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 220414,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000200,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 220426,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000220,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 221452,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000300,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 221516,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000220,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 221522,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000320,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 221530,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000320,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 221526,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000220,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 221682,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000220,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 221686,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000320,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 221694,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000320,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 221692,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000220,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 221700,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000320,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 221698,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000220,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 230536,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000160,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 230544,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000160,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 235080,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000030,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 235138,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000070,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 235252,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000150,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 235302,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000030,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 236254,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000320,
+      "target_num": 6000000000000000000
+    },
+    {
+      "id": 221704,
+      "tree_label": "F",
+      "reason": "minimum_sum",
+      "sum_num": 6000000000000000320,
+      "target_num": 6000000000000000000
+    }
+  ],
+  "infeasible_terminal_cells_kept_for_arithmetic": 0,
+  "leaf_counts_for_arithmetic": {
+    "F": 98992,
+    "N": 821,
+    "P": 2522,
+    "TN": 15806
+  },
+  "nonempty_checker_leaf_id_label_stream_sha256": "d6d08215bb0372b8186d97e02ade05f18fc54aa3252ebb0e974274cf725f6445",
+  "n12_historical_repairs_retained": []
+}

@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "satellites": 15,
+  "input_sha256": {
+    "coorbital_round4/numerical/n15/first_axis_300k_tree.jsonl": "65dc793bff0483f67837f50050ab76c88bc92da9ec9b773ab989b0aa3432af02",
+    "coorbital_round4/numerical/n15/first_axis_certificate.py": "deba7b965410ae2bc8c9cadec50bde708303d0aa410c4c05fe87740330404780",
+    "coorbital_round4/numerical/n15/first_axis_certificate_result.json": "703a7f8f87c06cbcbd0bdb15dc937c58b74f4c9afc3ca104b81c5dac443e13a2"
+  },
+  "domain_scale": "9000000000000000000",
+  "minimum_gap_over_pi": "5791/112500",
+  "maximum_gap_over_pi": "5/12",
+  "largest_gap_index": 7,
+  "orientation_pair": [
+    0,
+    14
+  ],
+  "nodes": 295423,
+  "interior_closed_splits": 147711,
+  "independently_feasible_nodes": 295423,
+  "arity_or_id_errors": 0,
+  "frontier": 0,
+  "feasible_cells_discarded": 0,
+  "tightened_boxes_omitting_feasible_points": 0,
+  "discarded_empty_cells": [],
+  "infeasible_terminal_cells_kept_for_arithmetic": 0,
+  "leaf_counts_for_arithmetic": {
+    "A": 20185,
+    "F": 101328,
+    "G": 20667,
+    "N": 5532
+  },
+  "nonempty_checker_leaf_id_label_stream_sha256": "a339fedacca8fd19ffbba59016c670f4c18ea5212e7e0b3bacf1143903094690",
+  "n12_historical_repairs_retained": []
+}

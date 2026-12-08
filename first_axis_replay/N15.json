@@ -1,0 +1,49 @@
+{
+  "status": "COMPLETE_COVER_PASS",
+  "scope": "Whole root only if COMPLETE_COVER_PASS; otherwise the explicitly retained frontier remains unresolved.",
+  "arithmetic": "exact rational domain and 128-bit outward integer intervals",
+  "satellites": 15,
+  "matrix_dimension": 7,
+  "matrix_scale": 1,
+  "root_gap_lower": "5791/112500",
+  "root_gap_upper": "5/12",
+  "domain_scale": "9000000000000000000",
+  "tree_counts": {
+    "nodes": 295423,
+    "splits": 147711,
+    "interior_splits": 147711,
+    "degenerate_splits": 0,
+    "empty": 0
+  },
+  "leaf_counts": {
+    "A": 20185,
+    "F": 101328,
+    "G": 20667,
+    "N": 5532
+  },
+  "nonempty_leaves": 147712,
+  "verified_result_ids": 147712,
+  "full_leaf_id_set_matched": true,
+  "failed": [],
+  "frontier_count": 0,
+  "frontier_path": "C:\\Users\\YYYY\\AppData\\Local\\Temp\\coorbital_six_e3d69fby\\raw\\N15_frontier.json",
+  "complete": true,
+  "workers": 4,
+  "proof_inputs": {
+    "coorbital_round4\\numerical\\n15\\first_axis_300k_tree.jsonl": "65dc793bff0483f67837f50050ab76c88bc92da9ec9b773ab989b0aa3432af02",
+    "C:\\Users\\YYYY\\AppData\\Local\\Temp\\coorbital_review_2ubnrmeb\\coorbital_round4\\numerical\\n15\\first_axis_certificate.py": "deba7b965410ae2bc8c9cadec50bde708303d0aa410c4c05fe87740330404780",
+    "C:\\Users\\YYYY\\AppData\\Local\\Temp\\coorbital_review_2ubnrmeb\\coorbital_round4\\numerical\\affine_force_exact.py": "bee5fbfedd8b46a1d3dece5143dc38627331a52fa8e2d73ef5d47b8847e8e7f0",
+    "C:\\Users\\YYYY\\AppData\\Local\\Temp\\coorbital_review_2ubnrmeb\\coorbital_round3\\numerical\\symmetric_second_axis_certificate.py": "dd5b2e7c148ee21b07d921b66cbd18d8bc968801bed1da80529a85e2deeed35a",
+    "C:\\Users\\YYYY\\AppData\\Local\\Temp\\coorbital_review_2ubnrmeb\\coorbital_round3\\numerical\\first_axis_cover_certificate.py": "a289ead60e6b38ff9241851325d814311af19240b6f94c1c6bce257ed7714b8b",
+    "C:\\Users\\YYYY\\AppData\\Local\\Temp\\coorbital_review_2ubnrmeb\\coorbital_round3\\numerical\\exact_scalar_cache.py": "fed5aeebf076a9451eeced3365ff7fc701078e7e71681246ed81edbe3c19ab2d"
+  },
+  "proof_input_hashes_unchanged": true,
+  "dependencies": [
+    "centroid-packing bootstrap: minimum gap >=5791*pi/112500",
+    "certified maximum-gap bound",
+    "reflection Phi concavity/monotonicity for N/B",
+    "complete vertex-symmetric N15 theorem for N/B",
+    "uniform 1/60 local theorem for L"
+  ],
+  "seconds": 412.5990552000003
+}

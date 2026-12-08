@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "satellites": 11,
+  "input_sha256": {
+    "coorbital_round3/literature/n11_first_axis_tree.jsonl": "4d1b2468520e8bb7cf6ee8ccdcb48e9b63f52d6b5f1e2161c5914d142b766d9b",
+    "coorbital_round3/literature/n11_first_axis_certificate.py": "a14d4386705dd56433bc2c9a2ca47556488cca6873f68738d750de912e0afe1b",
+    "coorbital_round3/literature/n11_first_axis_certificate_result.json": "57dd143fe565d1d3bf5fd767b086ed255db2e5ec08f0810a5e3ca01643bc6ce4"
+  },
+  "domain_scale": "3300000000000000000",
+  "minimum_gap_over_pi": "2/33",
+  "maximum_gap_over_pi": "46/33",
+  "largest_gap_index": 5,
+  "orientation_pair": [
+    0,
+    10
+  ],
+  "nodes": 357099,
+  "interior_closed_splits": 178549,
+  "independently_feasible_nodes": 357090,
+  "arity_or_id_errors": 0,
+  "frontier": 0,
+  "feasible_cells_discarded": 0,
+  "tightened_boxes_omitting_feasible_points": 0,
+  "discarded_empty_cells": [
+    {
+      "id": 356688,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6600000000000001777,
+      "target_num": 6600000000000000000
+    },
+    {
+      "id": 356694,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6600000000000001051,
+      "target_num": 6600000000000000000
+    },
+    {
+      "id": 356700,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6600000000000001051,
+      "target_num": 6600000000000000000
+    },
+    {
+      "id": 356866,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6600000000000001777,
+      "target_num": 6600000000000000000
+    },
+    {
+      "id": 356872,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6600000000000001051,
+      "target_num": 6600000000000000000
+    },
+    {
+      "id": 356878,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6600000000000001051,
+      "target_num": 6600000000000000000
+    },
+    {
+      "id": 357062,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6600000000000001051,
+      "target_num": 6600000000000000000
+    },
+    {
+      "id": 357068,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6600000000000001051,
+      "target_num": 6600000000000000000
+    },
+    {
+      "id": 357076,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 6600000000000001414,
+      "target_num": 6600000000000000000
+    }
+  ],
+  "infeasible_terminal_cells_kept_for_arithmetic": 0,
+  "leaf_counts_for_arithmetic": {
+    "F": 147595,
+    "N": 7126,
+    "P": 2970,
+    "TN": 20850
+  },
+  "nonempty_checker_leaf_id_label_stream_sha256": "684d865f738841c33c31a8d2f4a9400ecd814ad68f920b95c2de7b45594781ea",
+  "n12_historical_repairs_retained": []
+}

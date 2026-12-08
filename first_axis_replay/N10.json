@@ -1,0 +1,51 @@
+{
+  "exact_arithmetic": true,
+  "interval_bits": 128,
+  "satellites": 10,
+  "dimension": 9,
+  "matrix_dimension": 5,
+  "matrix_scale": 2,
+  "domain_scale": "3000000000000000000",
+  "workers": 8,
+  "tree_counts": {
+    "nodes": 236375,
+    "splits": 118187,
+    "interior_splits": 118187,
+    "degenerate_splits": 0,
+    "empty": 47
+  },
+  "leaf_counts": {
+    "N": 821,
+    "TN": 15806,
+    "P": 2522,
+    "F": 98992
+  },
+  "failed_leaves": [],
+  "total_nonempty_leaves": 118141,
+  "verified_result_ids": 118141,
+  "full_leaf_id_set_matched": true,
+  "active_frontier_count": 0,
+  "benchmark_only": false,
+  "complete": true,
+  "status": "PASS",
+  "structure_seconds": 3.5038733999826945,
+  "leaf_seconds_by_label_sum": {
+    "N": 4.550891000020783,
+    "TN": 1295.3768742040847,
+    "P": 65.23167379788356,
+    "F": 277.1652199967066
+  },
+  "estimated_seconds_per_1000_leaves_serial": {
+    "N": 5.5431071863834145,
+    "TN": 81.95475605492122,
+    "P": 25.8650570174003,
+    "F": 2.799874939355772
+  },
+  "seconds": 209.14175579999574,
+  "dependencies": [
+    "minimum gap greater than pi/15",
+    "N10 five-dimensional reflection identity",
+    "N10 negative hyperplane for P leaves",
+    "N10 vertex-symmetric second-axis certificate"
+  ]
+}

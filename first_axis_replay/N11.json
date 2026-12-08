@@ -1,0 +1,51 @@
+{
+  "exact_arithmetic": true,
+  "interval_bits": 128,
+  "satellites": 11,
+  "dimension": 10,
+  "matrix_dimension": 5,
+  "matrix_scale": 1,
+  "domain_scale": "3300000000000000000",
+  "workers": 8,
+  "tree_counts": {
+    "nodes": 357099,
+    "splits": 178549,
+    "interior_splits": 178549,
+    "degenerate_splits": 0,
+    "empty": 9
+  },
+  "leaf_counts": {
+    "N": 7126,
+    "TN": 20850,
+    "P": 2970,
+    "F": 147595
+  },
+  "failed_leaves": [],
+  "total_nonempty_leaves": 178541,
+  "verified_result_ids": 178541,
+  "full_leaf_id_set_matched": true,
+  "active_frontier_count": 0,
+  "benchmark_only": false,
+  "complete": true,
+  "status": "PASS",
+  "structure_seconds": 5.054869999992661,
+  "leaf_seconds_by_label_sum": {
+    "N": 41.188603999849875,
+    "TN": 4537.76512789703,
+    "P": 105.46914559841389,
+    "F": 536.2692926057498
+  },
+  "estimated_seconds_per_1000_leaves_serial": {
+    "N": 5.780045467281767,
+    "TN": 217.63861524685993,
+    "P": 35.51149683448279,
+    "F": 3.6333838721213443
+  },
+  "seconds": 658.1099509000196,
+  "dependencies": [
+    "minimum gap greater than 2*pi/33",
+    "N11 five-dimensional reflection identity",
+    "N11 separated negative hyperplane for P leaves",
+    "N11 vertex-symmetric second-axis certificate"
+  ]
+}

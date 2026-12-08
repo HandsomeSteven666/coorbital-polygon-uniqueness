@@ -1,0 +1,3 @@
+# Preserve the byte identities used in the proof and replay manifests.
+* -text
+*.zip binary

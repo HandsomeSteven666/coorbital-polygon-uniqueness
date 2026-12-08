@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-08",
+  "status": "DELIVERY_VERIFICATION_PASS",
+  "proof_model": "Collision-free limiting planar equal-mass coorbital angular problem",
+  "proved_empty_original_sets": 32,
+  "remaining_original_sets": 0,
+  "archive": {
+    "status": "PASS",
+    "file": "/workspace/scratch/eaa6f4805298/output/coorbital_complete_proof_2026_12_08.zip",
+    "bytes": 102419128,
+    "sha256": "22fb43265b874ff049c84af4a8c975148faf20490154fcd5c9754e18c60c83eb",
+    "archive_members": 855,
+    "historical_members_preserved": 742,
+    "manifest_sha256": "98f3dbfbf2de70560395e5ff448ffa603090cf8a8390f4da923f703bf6ec495b",
+    "verified_file_count": 854,
+    "original_empty_sets": 32,
+    "remaining_sets": 0
+  },
+  "extracted_archive_replay": {
+    "status": "SELECTED_ANALYTIC_REPLAY_PASS",
+    "scope": "Selected final geometric and N17\u2013N38 analytic certificates only",
+    "selected_jobs": [
+      "interleaved_19_21",
+      "low_centroid",
+      "uniqueness_17_21"
+    ],
+    "hash_verification_before": {
+      "status": "HASH_VERIFICATION_PASS",
+      "manifest_sha256": "98f3dbfbf2de70560395e5ff448ffa603090cf8a8390f4da923f703bf6ec495b",
+      "listed_files": 854,
+      "checked_bytes": 629114022,
+      "claims_file": "coorbital_final_claims_2026_12_08.json",
+      "problems": [],
+      "meaning": "File identity checking only; no mathematical certificate has been replayed by this operation."
+    },
+    "jobs": [
+      {
+        "job": "interleaved_19_21",
+        "source": "coorbital_round4/analytic/interleaved_19_21_certificate.py",
+        "returncode": 0,
+        "seconds": 1.6848694260006596,
+        "result": "01_interleaved_19_21.json",
+        "stdout": "01_interleaved_19_21.stdout.txt",
+        "stderr": "01_interleaved_19_21.stderr.txt",
+        "status": "PASS",
+        "result_sha256": "c304dc9b7b015f3901e2ce1b58023f145292ae86cc937d46a4be79a49368902c"
+      },
+      {
+        "job": "low_centroid",
+        "source": "coorbital_round4/root/low_centroid_branch_gap_certificate.py",
+        "returncode": 0,
+        "seconds": 18.210732235998876,
+        "result": "02_low_centroid.json",
+        "stdout": "02_low_centroid.stdout.txt",
+        "stderr": "02_low_centroid.stderr.txt",
+        "status": "PASS",
+        "result_sha256": "92d277fa2c940b207470771c19e9d9c465c39dd76a9f9336a3c1b33e44c446cc"
+      },
+      {
+        "job": "uniqueness_17_21",
+        "source": "coorbital_round4/analytic/uniqueness_17_21_centroid_certificate.py",
+        "returncode": 0,
+        "seconds": 39.89345393700023,
+        "result": "03_uniqueness_17_21.json",
+        "stdout": "03_uniqueness_17_21.stdout.txt",
+        "stderr": "03_uniqueness_17_21.stderr.txt",
+        "status": "PASS",
+        "result_sha256": "5a9873419f69cba0364febd46ae85e9338795bc6cdd50459a75f39f85e476e96"
+      }
+    ],
+    "hash_verification_after": {
+      "status": "HASH_VERIFICATION_PASS",
+      "manifest_sha256": "98f3dbfbf2de70560395e5ff448ffa603090cf8a8390f4da923f703bf6ec495b",
+      "listed_files": 854,
+      "checked_bytes": 629114022,
+      "claims_file": "coorbital_final_claims_2026_12_08.json",
+      "problems": [],
+      "meaning": "File identity checking only; no mathematical certificate has been replayed by this operation."
+    },
+    "frozen_bundle_unchanged": true,
+    "seconds": 60.45362297900101
+  },
+  "scope": "The extracted archive was fully hashed. The three named analytic programs were then recomputed and matched their frozen complete outputs. This packaging replay does not claim another rerun of all earlier proofs or large covering trees.",
+  "evidence_level": "Mathematical working proof with executed exact certificates and internal independent AI review; no human peer-review or proof-assistant formalization claim."
+}

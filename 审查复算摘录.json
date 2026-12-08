@@ -1,0 +1,474 @@
+{
+  "scope": "9 至 16 颗的两阶段树中，本次与前次合计完整重放 15 棵。16 颗第一阶段按用户要求停止，六棵补算树的几何检查均已完成。",
+  "archive_sha256": "22fb43265b874ff049c84af4a8c975148faf20490154fcd5c9754e18c60c83eb",
+  "manifest_sha256": "98f3dbfbf2de70560395e5ff448ffa603090cf8a8390f4da923f703bf6ec495b",
+  "manifest_files": 854,
+  "manifest_bytes": 629114022,
+  "native_windows_wrapper": {
+    "status": "REPLAY_FAIL",
+    "failed_job": "interleaved_17_18",
+    "first_11_passed": true,
+    "frozen_bundle_unchanged": true
+  },
+  "analytic_jobs": [
+    {
+      "job": "semicircle",
+      "raw_json_equal": true
+    },
+    {
+      "job": "gap_envelope",
+      "raw_json_equal": true
+    },
+    {
+      "job": "gap_envelope_sharp",
+      "raw_json_equal": true
+    },
+    {
+      "job": "gap_small_counts",
+      "raw_json_equal": true
+    },
+    {
+      "job": "centroid_bootstrap",
+      "raw_json_equal": true
+    },
+    {
+      "job": "small_gap_bootstrap",
+      "raw_json_equal": true
+    },
+    {
+      "job": "rank_envelope",
+      "raw_json_equal": true
+    },
+    {
+      "job": "rank_tail",
+      "raw_json_equal": true
+    },
+    {
+      "job": "rank_centroid",
+      "raw_json_equal": true
+    },
+    {
+      "job": "rank_half_centroid",
+      "raw_json_equal": true
+    },
+    {
+      "job": "quarter_bootstrap",
+      "raw_json_equal": true
+    },
+    {
+      "job": "interleaved_17_18",
+      "raw_json_equal": false,
+      "differing_fields": [
+        "source_hashes"
+      ],
+      "source_hashes_path_normalized_json_equal": true
+    },
+    {
+      "job": "interleaved_19_21",
+      "raw_json_equal": false,
+      "differing_fields": [
+        "source_hashes"
+      ],
+      "source_hashes_path_normalized_json_equal": true
+    },
+    {
+      "job": "low_centroid",
+      "raw_json_equal": true,
+      "differing_fields": [],
+      "source_hashes_path_normalized_json_equal": true
+    },
+    {
+      "job": "four_atom_floor",
+      "raw_json_equal": true,
+      "differing_fields": [],
+      "source_hashes_path_normalized_json_equal": true
+    },
+    {
+      "job": "uniqueness_17_21",
+      "raw_json_equal": false,
+      "differing_fields": [
+        "source_hashes"
+      ],
+      "source_hashes_path_normalized_json_equal": true
+    },
+    {
+      "job": "uniqueness_22_26",
+      "raw_json_equal": true,
+      "differing_fields": [],
+      "source_hashes_path_normalized_json_equal": true
+    },
+    {
+      "job": "uniqueness_27_29",
+      "raw_json_equal": true,
+      "differing_fields": [],
+      "source_hashes_path_normalized_json_equal": true
+    },
+    {
+      "job": "uniqueness_30_38",
+      "raw_json_equal": true,
+      "differing_fields": [],
+      "source_hashes_path_normalized_json_equal": true
+    }
+  ],
+  "full_small_tree_replays": [
+    {
+      "stage": "9first",
+      "status": "PASS",
+      "counts": {
+        "nodes": 48121,
+        "splits": 24060,
+        "interior_splits": 24060,
+        "degenerate_splits": 0,
+        "N": 930,
+        "TN": 4938,
+        "P": 787,
+        "F": 17385,
+        "empty": 21,
+        "failed": 0,
+        "fallback": 0
+      },
+      "active_frontier_count": 0,
+      "failed_leaves": [],
+      "complete": true
+    },
+    {
+      "stage": "9second",
+      "status": "PASS",
+      "tree_nodes": {
+        "nodes": 8317,
+        "splits": 4158,
+        "N": 1225,
+        "TN": 2934,
+        "empty": 0,
+        "fallback_N": 0,
+        "fallback_TN": 0
+      },
+      "unprocessed_nodes": 0,
+      "failed_leaves": [],
+      "complete": true
+    },
+    {
+      "stage": "10first",
+      "status": "PASS",
+      "tree_counts": {
+        "nodes": 236375,
+        "splits": 118187,
+        "interior_splits": 118187,
+        "degenerate_splits": 0,
+        "empty": 47
+      },
+      "leaf_counts": {
+        "N": 821,
+        "TN": 15806,
+        "P": 2522,
+        "F": 98992
+      },
+      "nonempty_leaves": 118141,
+      "verified_result_ids": 118141,
+      "full_leaf_id_set_matched": true,
+      "failed_leaves": [],
+      "active_frontier_count": 0,
+      "complete": true,
+      "raw_result": "first_axis_replay/N10.json"
+    },
+    {
+      "stage": "10second",
+      "status": "PASS",
+      "counts": {
+        "nodes": 1235,
+        "splits": 617,
+        "N": 54,
+        "TN": 105,
+        "F": 459,
+        "empty": 0,
+        "failed": 0
+      },
+      "active_frontier_count": 0,
+      "failed_leaves": [],
+      "complete": true
+    },
+    {
+      "stage": "11first",
+      "status": "PASS",
+      "tree_counts": {
+        "nodes": 357099,
+        "splits": 178549,
+        "interior_splits": 178549,
+        "degenerate_splits": 0,
+        "empty": 9
+      },
+      "leaf_counts": {
+        "N": 7126,
+        "TN": 20850,
+        "P": 2970,
+        "F": 147595
+      },
+      "nonempty_leaves": 178541,
+      "verified_result_ids": 178541,
+      "full_leaf_id_set_matched": true,
+      "failed_leaves": [],
+      "active_frontier_count": 0,
+      "complete": true,
+      "raw_result": "first_axis_replay/N11.json"
+    },
+    {
+      "stage": "11second",
+      "status": "PASS",
+      "counts": {
+        "nodes": 3791,
+        "splits": 1895,
+        "N": 67,
+        "TN": 470,
+        "F": 1359,
+        "empty": 0,
+        "failed": 0
+      },
+      "active_frontier_count": 0,
+      "failed_leaves": [],
+      "complete": true
+    },
+    {
+      "stage": "12first",
+      "status": "PASS",
+      "tree_counts": {
+        "nodes": 1564699,
+        "splits": 782349,
+        "interior_splits": 782349,
+        "degenerate_splits": 0,
+        "empty": 2
+      },
+      "leaf_counts": {
+        "B": 8232,
+        "F": 702910,
+        "N": 70643,
+        "TN": 563
+      },
+      "nonempty_leaves": 782348,
+      "verified_result_ids": 782348,
+      "full_leaf_id_set_matched": true,
+      "failed_leaves": [],
+      "active_frontier_count": 0,
+      "complete": true,
+      "raw_result": "first_axis_replay/N12.json"
+    },
+    {
+      "stage": "12second",
+      "status": "PASS",
+      "counts": {
+        "nodes": 2447,
+        "splits": 1223,
+        "N": 98,
+        "TN": 214,
+        "F": 912,
+        "empty": 0,
+        "failed": 0
+      },
+      "active_frontier_count": 0,
+      "failed_leaves": [],
+      "complete": true
+    },
+    {
+      "stage": "13first",
+      "status": "COMPLETE_COVER_PASS",
+      "tree_counts": {
+        "nodes": 114505,
+        "splits": 57252,
+        "interior_splits": 57252,
+        "degenerate_splits": 0,
+        "empty": 0
+      },
+      "nonempty_leaves": 57253,
+      "verified_result_ids": 57253,
+      "leaf_counts": {
+        "F": 37504,
+        "G": 7736,
+        "A": 10735,
+        "N": 1278
+      },
+      "frontier_count": 0,
+      "complete": true
+    },
+    {
+      "stage": "13second",
+      "status": "PASS",
+      "counts": {
+        "nodes": 10427,
+        "splits": 5213,
+        "N": 184,
+        "TN": 832,
+        "F": 4198,
+        "empty": 0,
+        "failed": 0
+      },
+      "active_frontier_count": 0,
+      "failed_leaves": [],
+      "complete": true
+    },
+    {
+      "stage": "14first",
+      "status": "COMPLETE_COVER_PASS",
+      "tree_counts": {
+        "nodes": 190163,
+        "splits": 95081,
+        "interior_splits": 95081,
+        "degenerate_splits": 0,
+        "empty": 0
+      },
+      "leaf_counts": {
+        "F": 62067,
+        "A": 16574,
+        "G": 14543,
+        "N": 1898
+      },
+      "nonempty_leaves": 95082,
+      "verified_result_ids": 95082,
+      "full_leaf_id_set_matched": true,
+      "failed_leaves": [],
+      "active_frontier_count": 0,
+      "complete": true,
+      "raw_result": "first_axis_replay/N14.json"
+    },
+    {
+      "stage": "14second",
+      "status": "PASS",
+      "counts": {
+        "nodes": 6795,
+        "splits": 3397,
+        "N": 209,
+        "TN": 539,
+        "F": 2650,
+        "empty": 0,
+        "failed": 0
+      },
+      "active_frontier_count": 0,
+      "failed_leaves": [],
+      "complete": true
+    },
+    {
+      "stage": "15first",
+      "status": "COMPLETE_COVER_PASS",
+      "tree_counts": {
+        "nodes": 295423,
+        "splits": 147711,
+        "interior_splits": 147711,
+        "degenerate_splits": 0,
+        "empty": 0
+      },
+      "leaf_counts": {
+        "A": 20185,
+        "F": 101328,
+        "G": 20667,
+        "N": 5532
+      },
+      "nonempty_leaves": 147712,
+      "verified_result_ids": 147712,
+      "full_leaf_id_set_matched": true,
+      "failed_leaves": [],
+      "active_frontier_count": 0,
+      "complete": true,
+      "raw_result": "first_axis_replay/N15.json"
+    },
+    {
+      "stage": "15second",
+      "status": "PASS",
+      "counts": {
+        "nodes": 33243,
+        "splits": 16621,
+        "N": 615,
+        "TN": 2703,
+        "F": 13304,
+        "empty": 0,
+        "failed": 0
+      },
+      "active_frontier_count": 0,
+      "failed_leaves": [],
+      "complete": true
+    },
+    {
+      "stage": "16second",
+      "status": "PASS",
+      "counts": {
+        "nodes": 22119,
+        "splits": 11059,
+        "N": 765,
+        "TN": 1538,
+        "F": 8757,
+        "empty": 0,
+        "failed": 0
+      },
+      "active_frontier_count": 0,
+      "failed_leaves": [],
+      "complete": true
+    }
+  ],
+  "applications_39_to_44": [
+    {
+      "record": "coorbital_round4/analytic/uniqueness_39_resistance_certificate_result.json",
+      "json_equal": true
+    },
+    {
+      "record": "coorbital_round4/analytic/uniqueness_40_joint_rank_certificate_result.json",
+      "json_equal": true
+    },
+    {
+      "record": "coorbital_round4/analytic/uniqueness_41_two_sided_rank_certificate_result.json",
+      "json_equal": true
+    },
+    {
+      "record": "coorbital_round4/analytic/uniqueness_42_joint_phase_certificate_result.json",
+      "json_equal": true
+    },
+    {
+      "record": "coorbital_round4/root/uniqueness_43_atom_certificate_result.json",
+      "json_equal": true
+    },
+    {
+      "record": "coorbital_round4/analytic/uniqueness_44_atom_certificate_result.json",
+      "json_equal": true
+    }
+  ],
+  "from_45_onwards": [
+    {
+      "record": "coorbital_round3/analytic/new_attack/centroid_gap_certificate_result.json",
+      "json_equal": true
+    },
+    {
+      "record": "coorbital_round3/analytic/new_attack/uniqueness_45_phase_certificate_result.json",
+      "json_equal": true
+    },
+    {
+      "record": "coorbital_round3/analytic/new_attack/uniqueness_46_certificate_result.json",
+      "json_equal": true
+    },
+    {
+      "record": "coorbital_round3/analytic/uniqueness_47_rank_certificate_result.json",
+      "json_equal": true
+    },
+    {
+      "record": "coorbital_round3/root/uniqueness_48_centroid_certificate_result.json",
+      "json_equal": true
+    },
+    {
+      "record": "coorbital_round3/analytic/uniqueness_49_floor_certificate_result.json",
+      "json_equal": true
+    },
+    {
+      "record": "coorbital_round3/analytic/uniqueness_50_certificate_result.json",
+      "json_equal": true
+    }
+  ],
+  "additional_first_axis_audit": {
+    "status": "PARTIAL_AT_USER_REQUEST",
+    "record": "first_axis_replay/summary.json",
+    "sha256": "7e0d096990358274cc1733e5ca7643f5c735e0ad92e75bf98ee48e234c57d15f",
+    "totals": {
+      "nodes": 3106794,
+      "strict_closed_splits": 1553394,
+      "required_nonempty": 1553342,
+      "geometrically_empty": 58,
+      "verified_nonempty_reported": 1547824,
+      "remaining_unconfirmed": 5518,
+      "failed_reported": 0
+    }
+  }
+}

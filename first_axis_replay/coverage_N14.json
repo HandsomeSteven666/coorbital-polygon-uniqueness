@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "satellites": 14,
+  "input_sha256": {
+    "coorbital_round4/numerical/n14/first_axis_250k_tree.jsonl": "04d8621aa43369a56857156094da3e9b98afdf1285978ebbcaf2c117c9316493",
+    "coorbital_round4/numerical/n14/first_axis_certificate.py": "25fff8683e8592953d47afc12c28d83c00ff27fb9d3a1016d806747b25584d84",
+    "coorbital_round4/numerical/n14/first_axis_certificate_result.json": "1894a743f9d3a393aadf2de7b8c4ba9622e9960753bdb7f8012f04f118475d5b"
+  },
+  "domain_scale": "21000000000000000000",
+  "minimum_gap_over_pi": "1/21",
+  "maximum_gap_over_pi": "5/12",
+  "largest_gap_index": 6,
+  "orientation_pair": [
+    0,
+    12
+  ],
+  "nodes": 190163,
+  "interior_closed_splits": 95081,
+  "independently_feasible_nodes": 190163,
+  "arity_or_id_errors": 0,
+  "frontier": 0,
+  "feasible_cells_discarded": 0,
+  "tightened_boxes_omitting_feasible_points": 0,
+  "discarded_empty_cells": [],
+  "infeasible_terminal_cells_kept_for_arithmetic": 0,
+  "leaf_counts_for_arithmetic": {
+    "A": 16574,
+    "F": 62067,
+    "G": 14543,
+    "N": 1898
+  },
+  "nonempty_checker_leaf_id_label_stream_sha256": "42caf6d5785afc971a2a8047a627cef04b8f608d6f02c962552deb92ed0b0438",
+  "n12_historical_repairs_retained": []
+}

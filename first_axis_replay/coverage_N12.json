@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "satellites": 12,
+  "input_sha256": {
+    "coorbital_round3/numerical/n12_tn_refinement/first_axis_refined_repaired_tree.jsonl": "420cbd38eafc3690529ba54d3b11077e09710bf1c1ef8e73d49df3bea0066566",
+    "coorbital_round3/root/n12/first_axis_certificate.py": "1b5b9f6f89ed60b471c1348e08b79bd3def8a88008298c6e074d5da16ca81f3a",
+    "coorbital_round3/numerical/n12_tn_refinement/first_axis_refined_certificate_result.json": "be0eaa8643791852b61ecc00114ed38e7c65244f398496ea8702688ec6f32c17"
+  },
+  "domain_scale": "9000000000000000000",
+  "minimum_gap_over_pi": "1/18",
+  "maximum_gap_over_pi": "25/18",
+  "largest_gap_index": 5,
+  "orientation_pair": [
+    0,
+    10
+  ],
+  "nodes": 1564699,
+  "interior_closed_splits": 782349,
+  "independently_feasible_nodes": 1564697,
+  "arity_or_id_errors": 0,
+  "frontier": 0,
+  "feasible_cells_discarded": 0,
+  "tightened_boxes_omitting_feasible_points": 0,
+  "discarded_empty_cells": [
+    {
+      "id": 597340,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 18518750000000002810,
+      "target_num": 18000000000000000000
+    },
+    {
+      "id": 597390,
+      "tree_label": "empty",
+      "reason": "minimum_sum",
+      "sum_num": 18518750000000002810,
+      "target_num": 18000000000000000000
+    }
+  ],
+  "infeasible_terminal_cells_kept_for_arithmetic": 0,
+  "leaf_counts_for_arithmetic": {
+    "B": 8232,
+    "F": 702910,
+    "N": 70643,
+    "TN": 563
+  },
+  "nonempty_checker_leaf_id_label_stream_sha256": "9b56eda6486ae815f47299c3717c42a28065e320e9af2d49214099bc4c6ae121",
+  "n12_historical_repairs_retained": [
+    784266,
+    787686,
+    788092,
+    789088,
+    789106,
+    789124
+  ]
+}
